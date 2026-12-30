@@ -23,12 +23,12 @@ Funciones principales:
 
 2. REQUISITOS
 -------------
-- WampServer (Apache + PHP 8.x con extension mysqli + MySQL o MariaDB).
+- Apache + PHP 8.x con extension mysqli + MySQL o MariaDB.
 - Navegador moderno con conexion a internet (React y Babel se cargan
   desde unpkg.com).
 
 
-3. INSTALACION LOCAL (WAMP)
+3. INSTALACION LOCAL en (WAMP)
 ---------------------------
 1) Copiar la carpeta del proyecto en C:\wamp64\www\newtech
 2) Iniciar WampServer (icono en verde).
